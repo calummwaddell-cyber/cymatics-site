@@ -1,0 +1,18 @@
+:root{--ink:#050509;--paper:#EDE8DF;--dim:rgba(237,232,223,.68);--champagne:#E3C99A;--line:rgba(227,201,154,.25)}
+*{box-sizing:border-box}
+html{background:var(--ink)}
+body{margin:0;color:var(--paper);font:17px/1.65 "New York","Iowan Old Style",Georgia,serif;
+background:radial-gradient(ellipse at 50% 0%,rgba(40,44,70,.35),transparent 60%),var(--ink)}
+main{max-width:720px;margin:0 auto;padding:40px 22px 64px}
+.hero{display:block;width:min(520px,100%);margin:0 auto -40px;aspect-ratio:1;
+background:url(glass.jpg) center/cover;
+-webkit-mask-image:radial-gradient(circle at center,#000 42%,transparent 70%);mask-image:radial-gradient(circle at center,#000 42%,transparent 70%)}
+header{display:flex;gap:18px;align-items:center;margin-bottom:28px;position:relative}
+header img{width:76px;height:76px;border-radius:17px;box-shadow:0 8px 28px rgba(0,0,0,.6)}
+.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:12px;font-weight:600;color:var(--champagne);margin:0 0 4px;font-family:-apple-system,"Helvetica Neue",sans-serif}
+h1{font-size:36px;line-height:1.15;margin:0;font-weight:300}
+h2{font-size:22px;font-weight:400;margin:38px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+a{color:var(--champagne)}
+.card{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:6px 22px;margin:22px 0}
+.muted{color:var(--dim);font-size:15px}
+footer{margin-top:48px;color:var(--dim);font-size:14px}
